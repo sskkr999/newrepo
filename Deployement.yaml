@@ -13,7 +13,7 @@ spec:
       labels:
         app: swiggy
     spec:
-      container:
+      containers:
         - name: cont-1
           image: shaikmustafa/dm
           ports:
